@@ -36,6 +36,32 @@ int main()
     printf("----------------------\n");
     printf("Billing system\n");
     printf("customerid\n");
+ printf("customername\n");
+    scanf("%c",&customername);
+    printf("customer phone number\n");
+    scanf("%d",&customerphonenumber);
+    printf("customerid\n");
+    scanf("%d",&customerid);
+    printf("----------------------\n");
+    printf("cosmetics\n\n");
+    printf("bodysoap(Rs 10)\n");
+    scanf("%d",&bodysoap);
+    printf("haircream(Rs 110)\n");
+    scanf("%d",&haircream);
+    printf("bodyspary(Rs 80)\n");
+    scanf("%d",&bodyspary);
+    printf("-----------------------\n");
+    printf("grocery\n\n");
+    printf("sugar(Rs 100)\n");
+    scanf("%d",&sugar);
+    printf("tea(Rs 20)\n");
+    scanf("%d",&tea);
+    printf("coffee(Rs 20)\n");
+    scanf("%d",&coffee);
+    int boso;
+    int hc;
+    int bs;
+    boso=10*bodysoap;
 
 
 
