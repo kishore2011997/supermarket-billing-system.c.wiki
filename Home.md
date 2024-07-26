@@ -11,6 +11,31 @@
 **Final Words**
     The project may be utilized in a variety of ways. For starters, the created application file can be used. Second, the C source code for the Customer Billing System project may be used to learn about C programming and its many features, such as user defined functions, structures, and so on. It is strongly discouraged to submit this C project as your college/school C project without making any changes.
 **PROGRAM**:
+#include<stdio.h>
+int main()
+{
+    char name[50];
+    int customerphonenumber;
+    int customerid;
+    int customername;
+    int bodysoap;
+    int haircream;
+    int bodyspary;
+    int sugar;
+    int tea;
+    int coffee;
+    int total;
+    int cosmetics;
+    int grocery;
+    int cosmeticstotal;
+    int grocerytotal;
+    printf("  Baky super market\n");
+    printf("88/3,crosscut road");
+    printf("  coimbatore ");
+    printf("Tamilnadu-641208.");
+    printf("----------------------\n");
+    printf("Billing system\n");
+    printf("customerid\n");
 
 
 
